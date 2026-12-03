@@ -20,7 +20,7 @@ The fixture under `examples/sample_project/` includes a README, a source module,
 | Target | Status |
 |---|---|
 | Agent Skills format | Metadata validated locally |
-| skills CLI | Public install awaits batch release |
+| skills CLI | Public Skills CLI install tested for Codex file placement; runtime behavior inside a live agent was not tested. |
 | Codex / Claude Code / Cursor / Copilot / Gemini CLI | Portable skill instructions; runtimes not individually tested |
 | Context CLI | Unit tests exercise selection, limits, exclusions, symlinks, and privacy output |
 
